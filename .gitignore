@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large local datasets and generated outputs
+*.tif
+*.tif.aux.xml
+*.gpkg
+*.npy
+*.png
+exemples/**/terrain/*.geojson
+exemples/**/export_sysmap*

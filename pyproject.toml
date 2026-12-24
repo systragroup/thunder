@@ -1,0 +1,47 @@
+[tool.poetry]
+name = "thunderpower"
+version = "0.1.0"
+description = "Least-cost path tools for power transmission lines and pipelines."
+authors = ["Arthur Dehgan <adehgan@systra.com>"]
+readme = "README.md"
+packages = [{ include = "thunderpower" }]
+
+[tool.poetry.dependencies]
+python = "^3.11.2"
+numpy = "<2.3"
+pandas = "<3.0"
+geopandas = "^1.0.1"
+shapely = "^2.0.0"
+scipy = "^1.14.1"
+rasterio = "^1.4.3"
+pyproj = "^3.7.0"
+polars = "^1.38.1"
+pyarrow = "^23.0.1"
+tqdm = "^4.67.0"
+networkx = "^3.4"
+folium = "^0.19"
+shapelysmooth = "^0.2.1"
+trimesh = "^4.5"
+openpyxl = "^3.1.5"
+requests = "^2.32.3"
+pillow = "^11.0.0"
+fastapi = "^0.115.0"
+mangum = "^0.19.0"
+pydantic = "^2.10.0"
+boto3 = "^1.35.0"
+python-dotenv = "^1.0.1"
+toml = "^0.10.2"
+uvicorn = "^0.32.0"
+
+[tool.poetry.group.notebooks.dependencies]
+matplotlib = "^3.9.2"
+contextily = "^1.6.2"
+ipykernel = "^6.29.5"
+jupyterlab = "^4.3.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.11.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
